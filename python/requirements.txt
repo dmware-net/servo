@@ -34,7 +34,7 @@ requests
 types-requests
 
 # For mach package on macOS.
-Mako == 1.2.2
+Mako == 1.4.2
 
 # For devtools tests.
 geckordp == 1.0.3
